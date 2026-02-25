@@ -1,0 +1,24 @@
+@import 'tailwindcss';
+
+* {
+  @apply transition-all duration-300;
+}
+
+.black-opacity::before {
+  content: '';
+  height: 100%;
+  width: 100%;
+  background-color: black;
+  position: absolute;
+  opacity: 0;
+  color: white;
+}
+
+.black-opacity:hover::before {
+  opacity: 0.2;
+}
+@theme {
+  --animate-spinner: spin 2s linear infinite;
+}
+
+@plugin 'tailwind-scrollbar';
